@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-dark-bg: #2c2f33;
+  --color-light-bg: #f8f8f8;
+  --color-blue: #4a68ef;
+  --color-text-light: #e5e5e5;
+  --color-text-dark: #333;
+  --color-secondary-text: #888;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: var(--color-dark-bg);
+  color: var(--color-text-light);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.pricing-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background-color: var(--color-light-bg);
+  color: var(--color-text-dark);
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 30px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Estilos para la tarjeta intermedia */
+.intermediate-card {
+  background-color: var(--color-blue);
+  color: #fff;
+}
+
+.intermediate-card .card-description {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.intermediate-card .card-button {
+  background-color: #fff;
+  color: var(--color-blue);
+}
+
+.intermediate-card .card-button:hover {
+  background-color: #f0f0f0;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card-price {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.card-description {
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  color: var(--color-secondary-text);
+}
+
+.card-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+
+.card-features li {
+  padding: 8px 0;
+  font-size: 1rem;
+}
+
+.card-button {
+  background-color: var(--color-text-dark);
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.card-button:hover {
+  background-color: #555;
+}
